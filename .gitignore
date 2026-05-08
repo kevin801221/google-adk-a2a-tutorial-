@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.uv/
+
+# 環境變數（含 secret）
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Build 產物
+**/app/static/
+**/frontend/dist/
+**/frontend/node_modules/
+**/frontend/tsconfig.tsbuildinfo
+
+# 測試
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cloud / 金鑰
+*.pem
+*-key.json
+service-account*.json
